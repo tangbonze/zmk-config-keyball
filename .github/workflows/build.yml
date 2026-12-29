@@ -1,0 +1,40 @@
+name: Build ZMK firmware (ZMK-Vial)
+
+on:
+  push:
+    branches:
+      - zmk-vial
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: "Release version tag (e.g. vial-1.0.0; leave blank for build only)"
+        required: false
+
+jobs:
+  build:
+    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@main
+    with:
+      archive_name: zmk-firmware
+
+  release:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.release != '' }}
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: zmk-firmware
+          path: artifacts
+      - name: Create Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${{ inputs.release }}" \
+            --title "${{ inputs.release }}" \
+            --generate-notes \
+            --target "${{ github.sha }}" \
+            artifacts/*.uf2

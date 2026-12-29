@@ -1,0 +1,5 @@
+config SHIELD_KEYBALL39_RB_LEFT
+    def_bool $(shields_list_contains,keyball39_rb_left)
+
+config SHIELD_KEYBALL39_RB_RIGHT
+    def_bool $(shields_list_contains,keyball39_rb_right)

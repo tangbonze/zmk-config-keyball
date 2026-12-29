@@ -1,0 +1,4 @@
+name: keyball61-tb-nv
+append:
+  EXTRA_CONF_FILE: keyball61-tb-nv.conf
+  EXTRA_DTC_OVERLAY_FILE: keyball61-tb-nv.overlay

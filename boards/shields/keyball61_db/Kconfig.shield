@@ -1,0 +1,5 @@
+config SHIELD_KEYBALL61_DB_LEFT
+    def_bool $(shields_list_contains,keyball61_db_left)
+
+config SHIELD_KEYBALL61_DB_RIGHT
+    def_bool $(shields_list_contains,keyball61_db_right)
