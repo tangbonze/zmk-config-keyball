@@ -1,0 +1,4 @@
+name: keyball-nv
+append:
+  EXTRA_CONF_FILE: keyball-nv.conf
+  EXTRA_DTC_OVERLAY_FILE: keyball-nv.overlay

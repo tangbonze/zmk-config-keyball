@@ -1,0 +1,13 @@
+file_format: "1"
+id: keyball39_db
+name: Keyball39 (DB)
+type: shield
+url: https://github.com/Yowkees/keyball
+requires: [pro_micro]
+exposes: [i2c_oled]
+features:
+  - keys
+  - display
+siblings:
+  - keyball39_db_left
+  - keyball39_db_right

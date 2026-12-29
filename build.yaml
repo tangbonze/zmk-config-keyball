@@ -1,0 +1,221 @@
+---
+include:
+  - board: nice_nano_v2
+    shield: keyball39_rb_left
+    snippet: keyball-oled
+    artifact-name: keyball39_rb_left_oled
+  - board: nice_nano_v2
+    shield: keyball39_rb_right
+    snippet: keyball-oled studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"rb-oled\"
+    artifact-name: keyball39_rb_right_oled
+  - board: nice_nano_v2
+    shield: keyball39_rb_left nice_view_adapter nice_view
+    snippet: keyball-nv
+    artifact-name: keyball39_rb_left_niceview
+  - board: nice_nano_v2
+    shield: keyball39_rb_right nice_view_adapter nice_view
+    snippet: keyball-nv studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"rb-nv\"
+    artifact-name: keyball39_rb_right_niceview
+  - board: nice_nano_v2
+    shield: keyball39_lb_left
+    snippet: keyball-oled studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"lb-oled\"
+    artifact-name: keyball39_lb_left_oled
+  - board: nice_nano_v2
+    shield: keyball39_lb_right
+    snippet: keyball-oled
+    artifact-name: keyball39_lb_right_oled
+  - board: nice_nano_v2
+    shield: keyball39_lb_left nice_view_adapter nice_view
+    snippet: keyball-nv studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"lb-nv\"
+    artifact-name: keyball39_lb_left_niceview
+  - board: nice_nano_v2
+    shield: keyball39_lb_right nice_view_adapter nice_view
+    snippet: keyball-nv
+    artifact-name: keyball39_lb_right_niceview
+  - board: nice_nano_v2
+    shield: keyball39_db_left
+    snippet: keyball-oled
+    artifact-name: keyball39_db_left_oled
+  - board: nice_nano_v2
+    shield: keyball39_db_right
+    snippet: keyball-oled studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"db-oled\"
+    artifact-name: keyball39_db_right_oled
+  - board: nice_nano_v2
+    shield: keyball39_db_left nice_view_adapter nice_view
+    snippet: keyball-nv
+    artifact-name: keyball39_db_left_niceview
+  - board: nice_nano_v2
+    shield: keyball39_db_right nice_view_adapter nice_view
+    snippet: keyball-nv studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"db-nv\"
+    artifact-name: keyball39_db_right_niceview
+  - board: nice_nano_v2
+    shield: keyball39_nb_left
+    snippet: keyball-oled
+    artifact-name: keyball39_nb_left_oled
+  - board: nice_nano_v2
+    shield: keyball39_nb_right
+    snippet: keyball-oled studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"nb-oled\"
+    artifact-name: keyball39_nb_right_oled
+  - board: nice_nano_v2
+    shield: keyball39_nb_left nice_view_adapter nice_view
+    snippet: keyball-nv
+    artifact-name: keyball39_nb_left_niceview
+  - board: nice_nano_v2
+    shield: keyball39_nb_right nice_view_adapter nice_view
+    snippet: keyball-nv studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"nb-nv\"
+    artifact-name: keyball39_nb_right_niceview
+  - board: nice_nano_v2
+    shield: keyball44_rb_left
+    snippet: keyball-oled
+    artifact-name: keyball44_rb_left_oled
+  - board: nice_nano_v2
+    shield: keyball44_rb_right
+    snippet: keyball-oled studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"rb-oled\"
+    artifact-name: keyball44_rb_right_oled
+  - board: nice_nano_v2
+    shield: keyball44_rb_left nice_view_adapter nice_view
+    snippet: keyball-nv
+    artifact-name: keyball44_rb_left_niceview
+  - board: nice_nano_v2
+    shield: keyball44_rb_right nice_view_adapter nice_view
+    snippet: keyball-nv studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"rb-nv\"
+    artifact-name: keyball44_rb_right_niceview
+  - board: nice_nano_v2
+    shield: keyball44_lb_left
+    snippet: keyball-oled studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"lb-oled\"
+    artifact-name: keyball44_lb_left_oled
+  - board: nice_nano_v2
+    shield: keyball44_lb_right
+    snippet: keyball-oled
+    artifact-name: keyball44_lb_right_oled
+  - board: nice_nano_v2
+    shield: keyball44_lb_left nice_view_adapter nice_view
+    snippet: keyball-nv studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"lb-nv\"
+    artifact-name: keyball44_lb_left_niceview
+  - board: nice_nano_v2
+    shield: keyball44_lb_right nice_view_adapter nice_view
+    snippet: keyball-nv
+    artifact-name: keyball44_lb_right_niceview
+  - board: nice_nano_v2
+    shield: keyball44_db_left
+    snippet: keyball-oled
+    artifact-name: keyball44_db_left_oled
+  - board: nice_nano_v2
+    shield: keyball44_db_right
+    snippet: keyball-oled studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"db-oled\"
+    artifact-name: keyball44_db_right_oled
+  - board: nice_nano_v2
+    shield: keyball44_db_left nice_view_adapter nice_view
+    snippet: keyball-nv
+    artifact-name: keyball44_db_left_niceview
+  - board: nice_nano_v2
+    shield: keyball44_db_right nice_view_adapter nice_view
+    snippet: keyball-nv studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"db-nv\"
+    artifact-name: keyball44_db_right_niceview
+  - board: nice_nano_v2
+    shield: keyball44_nb_left
+    snippet: keyball-oled
+    artifact-name: keyball44_nb_left_oled
+  - board: nice_nano_v2
+    shield: keyball44_nb_right
+    snippet: keyball-oled studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"nb-oled\"
+    artifact-name: keyball44_nb_right_oled
+  - board: nice_nano_v2
+    shield: keyball44_nb_left nice_view_adapter nice_view
+    snippet: keyball-nv
+    artifact-name: keyball44_nb_left_niceview
+  - board: nice_nano_v2
+    shield: keyball44_nb_right nice_view_adapter nice_view
+    snippet: keyball-nv studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"nb-nv\"
+    artifact-name: keyball44_nb_right_niceview
+  - board: nice_nano_v2
+    shield: keyball61_rb_left
+    snippet: keyball-oled
+    artifact-name: keyball61_rb_left_oled
+  - board: nice_nano_v2
+    shield: keyball61_rb_right
+    snippet: keyball-oled studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"rb-oled\"
+    artifact-name: keyball61_rb_right_oled
+  - board: nice_nano_v2
+    shield: keyball61_rb_left nice_view_adapter nice_view
+    snippet: keyball-nv
+    artifact-name: keyball61_rb_left_niceview
+  - board: nice_nano_v2
+    shield: keyball61_rb_right nice_view_adapter nice_view
+    snippet: keyball61-tb-nv studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"rb-nv\"
+    artifact-name: keyball61_rb_right_niceview
+  - board: nice_nano_v2
+    shield: keyball61_lb_left
+    snippet: keyball-oled studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"lb-oled\"
+    artifact-name: keyball61_lb_left_oled
+  - board: nice_nano_v2
+    shield: keyball61_lb_right
+    snippet: keyball-oled
+    artifact-name: keyball61_lb_right_oled
+  - board: nice_nano_v2
+    shield: keyball61_lb_left nice_view_adapter nice_view
+    snippet: keyball61-tb-nv studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"lb-nv\"
+    artifact-name: keyball61_lb_left_niceview
+  - board: nice_nano_v2
+    shield: keyball61_lb_right nice_view_adapter nice_view
+    snippet: keyball-nv
+    artifact-name: keyball61_lb_right_niceview
+  - board: nice_nano_v2
+    shield: keyball61_db_left
+    snippet: keyball-oled
+    artifact-name: keyball61_db_left_oled
+  - board: nice_nano_v2
+    shield: keyball61_db_right
+    snippet: keyball-oled studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"db-oled\"
+    artifact-name: keyball61_db_right_oled
+  - board: nice_nano_v2
+    shield: keyball61_db_left nice_view_adapter nice_view
+    snippet: keyball61-tb-nv
+    artifact-name: keyball61_db_left_niceview
+  - board: nice_nano_v2
+    shield: keyball61_db_right nice_view_adapter nice_view
+    snippet: keyball61-tb-nv studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"db-nv\"
+    artifact-name: keyball61_db_right_niceview
+  - board: nice_nano_v2
+    shield: keyball61_nb_left
+    snippet: keyball-oled
+    artifact-name: keyball61_nb_left_oled
+  - board: nice_nano_v2
+    shield: keyball61_nb_right
+    snippet: keyball-oled studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"nb-oled\"
+    artifact-name: keyball61_nb_right_oled
+  - board: nice_nano_v2
+    shield: keyball61_nb_left nice_view_adapter nice_view
+    snippet: keyball-nv
+    artifact-name: keyball61_nb_left_niceview
+  - board: nice_nano_v2
+    shield: keyball61_nb_right nice_view_adapter nice_view
+    snippet: keyball-nv studio-rpc-usb-uart
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"nb-nv\"
+    artifact-name: keyball61_nb_right_niceview
+  - board: nice_nano_v2
+    shield: settings_reset
+    artifact-name: settings_reset
