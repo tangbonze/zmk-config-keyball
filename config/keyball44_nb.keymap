@@ -16,6 +16,7 @@
 #include <dt-bindings/zmk/runtime_input_processor.h>
 #include <dt-bindings/input/input-event-codes.h>
 #include <behaviors/runtime-input-processor.dtsi>
+#include <input/processors.dtsi>
 #include <input/processors/runtime-input-processor.dtsi>
 
 &lt {

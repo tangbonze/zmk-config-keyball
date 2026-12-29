@@ -17,7 +17,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [keyball39, keyball44, keyball61]
+        shard: [keyball39_rb, keyball39_lb, keyball39_db, keyball39_nb, keyball44_rb, keyball44_lb, keyball44_db, keyball44_nb, keyball61_rb, keyball61_lb, keyball61_db, keyball61_nb]
     container:
       image: zmkfirmware/zmk-build-arm:stable
     steps:
@@ -30,7 +30,7 @@ jobs:
           import yaml, sys
           shard = sys.argv[1]
           data = yaml.safe_load(open("build.yaml"))
-          inc = [e for e in data["include"] if e.get("artifact", "").startswith(shard + "_") or (shard == "keyball61" and e.get("artifact") == "settings_reset")]
+          inc = [e for e in data["include"] if e.get("artifact", "").startswith(shard + "_") or (shard == "keyball61_nb" and e.get("artifact") == "settings_reset")]
           yaml.safe_dump({"include": inc}, open("build.yaml", "w"), sort_keys=False)
           print(f"Shard {shard}: {len(inc)} targets")
           ' "${{ matrix.shard }}"

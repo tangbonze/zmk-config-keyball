@@ -54,8 +54,10 @@ manifest:
     - name: zmk-feature-runtime-combo
       import: true
     - name: zmk-feature-runtime-tapdance
+      import: true
     - name: zmk-feature-input-stream
     - name: zmk-feature-module-physical-layout
+    - name: zmk-feature-fast-keymap
     - name: zmk-feature-device-info
     - name: zmk-feature-kscan-diagnostics
     - name: zmk-feature-watchdog
