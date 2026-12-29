@@ -1,0 +1,13 @@
+file_format: "1"
+id: keyball61_rb
+name: Keyball61 (RB)
+type: shield
+url: https://github.com/Yowkees/keyball
+requires: [pro_micro]
+exposes: [i2c_oled]
+features:
+  - keys
+  - display
+siblings:
+  - keyball61_rb_left
+  - keyball61_rb_right

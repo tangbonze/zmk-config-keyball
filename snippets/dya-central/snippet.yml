@@ -1,0 +1,3 @@
+name: dya-central
+append:
+  EXTRA_CONF_FILE: dya-central.conf

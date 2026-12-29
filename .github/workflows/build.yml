@@ -1,0 +1,88 @@
+name: Build ZMK firmware (DYA Studio)
+
+on:
+  push:
+    branches:
+      - DYA
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: "Release version tag (e.g. dya-1.0.0; leave blank for build only)"
+        required: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [keyball39, keyball44, keyball61]
+    container:
+      image: zmkfirmware/zmk-build-arm:stable
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Filter build.yaml for shard
+        run: |
+          python3 -c '
+          import yaml, sys
+          shard = sys.argv[1]
+          data = yaml.safe_load(open("build.yaml"))
+          inc = [e for e in data["include"] if e.get("artifact", "").startswith(shard + "_") or (shard == "keyball61" and e.get("artifact") == "settings_reset")]
+          yaml.safe_dump({"include": inc}, open("build.yaml", "w"), sort_keys=False)
+          print(f"Shard {shard}: {len(inc)} targets")
+          ' "${{ matrix.shard }}"
+
+      - name: Cache west modules
+        uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: dependencies/
+          key: ${{ runner.os }}-dya-modules-${{ hashFiles('config/west*.yml') }}
+          restore-keys: |
+            ${{ runner.os }}-dya-modules-
+
+      - name: Init west workspace
+        run: |
+          git config --global --add safe.directory ${{ github.workspace }}
+          west init -l config --mf west-isolated.yml
+          west update --narrow
+          west zephyr-export
+
+      - name: Build
+        run: west zmk-build -d ./build -q
+
+      - name: Collect artifacts
+        run: |
+          mkdir -p artifacts
+          find ./build -type f -path '*/zephyr/zmk.uf2' | while read -r f; do
+            name=$(basename "$(dirname "$(dirname "$f")")")
+            mv "$f" "artifacts/${name}.uf2"
+          done
+
+      - name: Upload shard artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: zmk-firmware-${{ matrix.shard }}
+          path: artifacts
+
+  release:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.release != '' }}
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: zmk-firmware-*
+          path: artifacts
+          merge-multiple: true
+      - name: Create Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${{ inputs.release }}"             --title "${{ inputs.release }}"             --generate-notes             --target "${{ github.sha }}"             artifacts/*.uf2
