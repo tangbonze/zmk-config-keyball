@@ -61,17 +61,17 @@
                 &trans &kp EXCL &kp AT &kp HASH &kp DLLR &kp PRCNT &kp CARET &kp AMPS &kp ASTRK &kp LPAR &kp RPAR &trans
                 &trans &bt BT_CLR &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &trans &kp MINUS &kp EQUAL &kp LBKT &kp RBKT &kp SQT &trans
                 &trans &trans &trans &trans &trans &trans &kp UNDER &kp PLUS &trans &trans &kp BSLH &trans
-                &trans &trans &trans &trans &trans &trans &trans &trans
+                &out OUT_TOG &studio_unlock &trans &trans &mo 3 &mo 0 &trans &trans
             >;
         };
 
         function_layer {
             label = "FUN";
             bindings = <
-                &bootloader &kp F1 &kp F2 &kp F3 &kp F4 &bootloader &trans &trans &trans &trans &trans &bootloader
+                &trans &kp F1 &kp F2 &kp F3 &kp F4 &trans &trans &trans &trans &trans &trans &trans
                 &trans &kp F5 &kp F6 &kp F7 &kp F8 &trans &trans &trans &trans &trans &trans &trans
                 &trans &kp F9 &kp F10 &kp F11 &kp F12 &trans &trans &trans &trans &trans &trans &trans
-                &bootloader &trans &trans &trans &trans &trans &trans &bootloader
+                &bootloader &out OUT_TOG &studio_unlock &trans &trans &mo 0 &trans &bootloader
             >;
         };
 
