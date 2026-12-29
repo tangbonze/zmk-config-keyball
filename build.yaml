@@ -7,7 +7,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball39_rb_right
     snippets: [keyball-oled, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"rb-oled\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="rb-oled"
     artifact: keyball39_rb_right_oled
   - board: nice_nano//zmk
     shield: keyball39_rb_left nice_view_adapter nice_view
@@ -16,12 +16,12 @@ include:
   - board: nice_nano//zmk
     shield: keyball39_rb_right nice_view_adapter nice_view
     snippets: [keyball-nv, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"rb-nv\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="rb-nv"
     artifact: keyball39_rb_right_niceview
   - board: nice_nano//zmk
     shield: keyball39_lb_left
     snippets: [keyball-oled, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"lb-oled\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="lb-oled"
     artifact: keyball39_lb_left_oled
   - board: nice_nano//zmk
     shield: keyball39_lb_right
@@ -30,7 +30,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball39_lb_left nice_view_adapter nice_view
     snippets: [keyball-nv, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"lb-nv\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="lb-nv"
     artifact: keyball39_lb_left_niceview
   - board: nice_nano//zmk
     shield: keyball39_lb_right nice_view_adapter nice_view
@@ -43,7 +43,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball39_db_right
     snippets: [keyball-oled, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"db-oled\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="db-oled"
     artifact: keyball39_db_right_oled
   - board: nice_nano//zmk
     shield: keyball39_db_left nice_view_adapter nice_view
@@ -52,7 +52,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball39_db_right nice_view_adapter nice_view
     snippets: [keyball-nv, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"db-nv\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="db-nv"
     artifact: keyball39_db_right_niceview
   - board: nice_nano//zmk
     shield: keyball39_nb_left
@@ -61,7 +61,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball39_nb_right
     snippets: [keyball-oled, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"nb-oled\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="nb-oled"
     artifact: keyball39_nb_right_oled
   - board: nice_nano//zmk
     shield: keyball39_nb_left nice_view_adapter nice_view
@@ -70,7 +70,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball39_nb_right nice_view_adapter nice_view
     snippets: [keyball-nv, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"nb-nv\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="nb-nv"
     artifact: keyball39_nb_right_niceview
   - board: nice_nano//zmk
     shield: keyball44_rb_left
@@ -79,7 +79,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball44_rb_right
     snippets: [keyball-oled, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"rb-oled\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="rb-oled"
     artifact: keyball44_rb_right_oled
   - board: nice_nano//zmk
     shield: keyball44_rb_left nice_view_adapter nice_view
@@ -88,12 +88,12 @@ include:
   - board: nice_nano//zmk
     shield: keyball44_rb_right nice_view_adapter nice_view
     snippets: [keyball-nv, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"rb-nv\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="rb-nv"
     artifact: keyball44_rb_right_niceview
   - board: nice_nano//zmk
     shield: keyball44_lb_left
     snippets: [keyball-oled, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"lb-oled\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="lb-oled"
     artifact: keyball44_lb_left_oled
   - board: nice_nano//zmk
     shield: keyball44_lb_right
@@ -102,7 +102,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball44_lb_left nice_view_adapter nice_view
     snippets: [keyball-nv, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"lb-nv\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="lb-nv"
     artifact: keyball44_lb_left_niceview
   - board: nice_nano//zmk
     shield: keyball44_lb_right nice_view_adapter nice_view
@@ -115,7 +115,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball44_db_right
     snippets: [keyball-oled, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"db-oled\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="db-oled"
     artifact: keyball44_db_right_oled
   - board: nice_nano//zmk
     shield: keyball44_db_left nice_view_adapter nice_view
@@ -124,7 +124,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball44_db_right nice_view_adapter nice_view
     snippets: [keyball-nv, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"db-nv\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="db-nv"
     artifact: keyball44_db_right_niceview
   - board: nice_nano//zmk
     shield: keyball44_nb_left
@@ -133,7 +133,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball44_nb_right
     snippets: [keyball-oled, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"nb-oled\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="nb-oled"
     artifact: keyball44_nb_right_oled
   - board: nice_nano//zmk
     shield: keyball44_nb_left nice_view_adapter nice_view
@@ -142,7 +142,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball44_nb_right nice_view_adapter nice_view
     snippets: [keyball-nv, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"nb-nv\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="nb-nv"
     artifact: keyball44_nb_right_niceview
   - board: nice_nano//zmk
     shield: keyball61_rb_left
@@ -151,7 +151,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball61_rb_right
     snippets: [keyball-oled, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"rb-oled\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="rb-oled"
     artifact: keyball61_rb_right_oled
   - board: nice_nano//zmk
     shield: keyball61_rb_left nice_view_adapter nice_view
@@ -160,12 +160,12 @@ include:
   - board: nice_nano//zmk
     shield: keyball61_rb_right nice_view_adapter nice_view
     snippets: [keyball61-tb-nv, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"rb-nv\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="rb-nv"
     artifact: keyball61_rb_right_niceview
   - board: nice_nano//zmk
     shield: keyball61_lb_left
     snippets: [keyball-oled, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"lb-oled\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="lb-oled"
     artifact: keyball61_lb_left_oled
   - board: nice_nano//zmk
     shield: keyball61_lb_right
@@ -174,7 +174,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball61_lb_left nice_view_adapter nice_view
     snippets: [keyball61-tb-nv, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"lb-nv\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="lb-nv"
     artifact: keyball61_lb_left_niceview
   - board: nice_nano//zmk
     shield: keyball61_lb_right nice_view_adapter nice_view
@@ -187,7 +187,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball61_db_right
     snippets: [keyball-oled, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"db-oled\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="db-oled"
     artifact: keyball61_db_right_oled
   - board: nice_nano//zmk
     shield: keyball61_db_left nice_view_adapter nice_view
@@ -196,7 +196,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball61_db_right nice_view_adapter nice_view
     snippets: [keyball61-tb-nv, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"db-nv\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="db-nv"
     artifact: keyball61_db_right_niceview
   - board: nice_nano//zmk
     shield: keyball61_nb_left
@@ -205,7 +205,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball61_nb_right
     snippets: [keyball-oled, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"nb-oled\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="nb-oled"
     artifact: keyball61_nb_right_oled
   - board: nice_nano//zmk
     shield: keyball61_nb_left nice_view_adapter nice_view
@@ -214,7 +214,7 @@ include:
   - board: nice_nano//zmk
     shield: keyball61_nb_right nice_view_adapter nice_view
     snippets: [keyball-nv, dya-central, studio-rpc-usb-uart]
-    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT=\"nb-nv\"
+    cmake-args: -DCONFIG_ZMK_CONTROL_HID_VARIANT="nb-nv"
     artifact: keyball61_nb_right_niceview
   - board: nice_nano//zmk
     shield: settings_reset
